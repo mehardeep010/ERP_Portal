@@ -1,0 +1,79 @@
+So, I am listing important things given in document to cover first: 
+Student:
+Register drop section 
+Ensure no repetition in section or registration of full 
+Drop should be before stated deadline 
+View timetable
+Browse course catalog 
+View grades
+Download transcript
+
+Instructor:
+Manage assigned sections
+See their section for term 
+Enter scores of students 
+Have button to compute final grades
+View stats of the class
+If not his section then don’t allow edit
+
+Admin:
+Add users 
+Create courses and sections
+Assign instructor to section
+Toggle maintenance
+Manage users, courses, assignments etc - means add and remove 
+Edit course and sections
+Broadcast notification to users 
+
+At login: authentication approval
+At maintenance: users can’t edit
+General: for long processes, display loading message.
+
+Now, moving on to actual control flow I planned for these tasks to accomplish:
+
+We could have general side bar open for all users which will remain open and will have crucial options. 
+For instructor:
+
+Sidebar may have 2 options: "My sections" and "All sections". 
+"My Sections" will display all of his sections in banners with short details about the section like Course code, semester, year and maybe things like class strength. 
+"All Sections" would also show similar screen but list all sections in the university, likely grouped (I will discuss about grouping later)
+
+Whenever any section is clicked, its full page would open up. I would have full info including grading criteria, total marks etc. with 3 buttons: Grade students, edit section, class statistics. 
+"Edit section" would lead to a page where all section details will be in text boxes and filled. whichever things instructor edits, will be edited after a warning that he is sure he want to edit all this and warning if it would cause marks reset. Basically if he resets the total marks in a grading component, any marks given to students in that section would reset to null. 
+"Grade Students" button will open list of students enrolled in the section and prof can individually click to open a student's page and give him marks for respective components. 
+There will be a compute final grade button both on individual student page and on students list page that would work and finalize marks and grade only if all components are filled.
+"Class stats" give simple class stats like average median etc. for each component and will do graphs if time remaining.
+
+That is all for instructor
+
+For student dashboard:
+
+I am thinking of having following on sidebar: "course catalog", "VIew Timetable", "View Grades", "My sections/Registrations"
+
+Course Catalog will list all sections that can be registered for (all sections displayed like in instructor's case). THere will be minimal details like code, capacity filled, prof name, department and sem/year. These will be sorted by course department and separted by headings. I am still to decide whether to keep register button next to each bar or display after clicking on course.
+"My sections" in student's would display student's registrations with banners and some options with each like drop course and displaying drop deadline. I was thinking of having a middlle interface for choosing semester, but I am planning to not do it now.
+"Timetable" will show a list of semester/year to choose from and after clicking on a button for the sem, will guide to a page showing table of schedule having all current sections' schedule.
+"See grades" will have similar banners listing semesters/tears and by clicking expand button, will show final  grades mapped to course code and sgpa. We could also keep them open and not expand for simplicity, whatever you recommend.
+"Section details" would open upon clicking a section in "My sections" and display all details of the course.
+THis completes student flow.
+
+Now Admin Dashboard:
+Side bars: 
+- create new user
+- manage courses
+- manage sections
+- Maintenance
+- Announcements
+"New User" will have 3 buttons on the panel for student, instructor and admin
+Any one chosen will display below the form to enter new user with details specific to their role. 
+"Manage Courses" page shows catalog of all existing courses (not sections) {difference the section is an actual classroom taught adopting a course identity}. Each course would have edit option and down below a button to add new course, which would open a page to enter details of course and submit button to create course.
+Similarly, "Manage Sections" would display all sections with an edit button on the side. and there would be create new button. The edit page of this will have a button to assign instructor also.
+THe maintenance page will simply have a toggle bar which when turned on, would display a yellow bar on top for all users, disallowing edit. 
+The announcement page would have check box system to select student and/or instructors and/or admin and a text box belowto enter message and enter.
+
+THis completes admin.
+
+One thing I forgot to mention - all users have another side heading called profile which would open a page showing their details, they can get notifications there and also have a button to change password.
+Complete. Do report if any inconsistencies found.
+
+Also, to add import export features wherever asked, I hadn't made that into the flow.

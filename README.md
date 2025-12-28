@@ -1,6 +1,14 @@
 # University ERP System
 
-Java Swing desktop app for course registration and grading.
+Desktop ERP for university course management with role-based access and grading workflows
+
+<img width="747" height="396" alt="Screenshot 2025-12-29 015322" src="https://github.com/user-attachments/assets/2d8caebf-3928-4d0a-b2f2-08c47bb604c0" />
+<img width="744" height="391" alt="Screenshot 2025-12-29 015408" src="https://github.com/user-attachments/assets/b508a371-6e37-4582-86f1-45a2438c4a12" />
+<img width="750" height="390" alt="Screenshot 2025-12-29 015354" src="https://github.com/user-attachments/assets/516a7038-7b98-4049-9187-660fc431e652" />
+<img width="752" height="391" alt="Screenshot 2025-12-29 015338" src="https://github.com/user-attachments/assets/850a3997-f0ea-43e7-96cd-2470c598c7dd" />
+
+
+
 
 ## What It Does
 
